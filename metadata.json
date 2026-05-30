@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Zara ",
+  "description": "A premium, ultra-fast, high-converting modern e-commerce website inspired by Zara, featuring a cinematic UI and AI-powered elements.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
